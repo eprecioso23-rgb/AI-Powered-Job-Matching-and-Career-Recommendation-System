@@ -1,0 +1,7 @@
+job_id,title,employer,location,category,education_level,preferred_course,required_skills,source,date_collected
+J001,Junior Data Analyst,Sample Company A,Butuan City,Information Technology,Bachelor's degree,BS Information Systems; BS Computer Science,python; excel; data analysis; communication,Sample,2026-12-01
+J002,IT Support Specialist,Sample Company B,Butuan City,Information Technology,Bachelor's degree,BS Information Systems; BS Information Technology,troubleshooting; networking; communication,Sample,2026-12-01
+J003,Business Analyst,Sample Company C,Davao City,Business,Bachelor's degree,BS Information Systems; BS Business Administration,excel; data analysis; project management; communication,Sample,2026-12-01
+J004,Web Developer,Sample Company D,Butuan City,Information Technology,Bachelor's degree,BS Information Systems; BS Computer Science,html; css; javascript; python,Sample,2026-12-01
+J005,Database Administrator,Sample Company E,Davao City,Information Technology,Bachelor's degree,BS Information Systems; BS Computer Science,sql; database design; troubleshooting,Sample,2026-12-01
+J006,Administrative Assistant,Sample Company F,Butuan City,Administration,Bachelor's degree,Any course,excel; communication; documentation,Sample,2026-12-01
